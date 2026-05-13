@@ -1,0 +1,6 @@
+@SmartCityBackend_HostAddress = http://localhost:5118
+
+GET {{SmartCityBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
